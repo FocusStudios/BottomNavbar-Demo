@@ -153,24 +153,6 @@
             animation: Plus2 0.3s forwards;
         }
 
-        .Shadow {
-            position: absolute;
-            bottom: 15px;
-            width: 40px;
-            height: 12px;
-            border-radius: 50%;
-            filter: blur(4px);
-            background: var(--shadow);
-        }
-
-        nav.active .Shadow {
-            animation: Shadow1 0.7s;
-        }
-
-        nav.inactive .Shadow {
-            animation: Shadow2 0.7s;
-        }
-
         .submenu {
             position: absolute;
             bottom: 0;
@@ -301,26 +283,6 @@
             }
         }
 
-        @keyframes Shadow1 {
-            40% {
-                transform: scale(0.7);
-            }
-
-            100% {
-                transform: scale(1);
-            }
-        }
-
-        @keyframes Shadow2 {
-            40% {
-                transform: scale(0.7);
-            }
-
-            100% {
-                transform: scale(1);
-            }
-        }
-
         @keyframes Button1 {
             40% {
                 transform: scale(0.7);
@@ -429,8 +391,6 @@
                 </div>
 
                 <section class="main-container">
-
-                    <div class="Shadow"></div>
 
                     <!-- Icons -->
 
